@@ -1,0 +1,264 @@
+// ============================================================
+// TUGAS APLIKOM 1
+// DAFTAR SOFTWARE APLIKASI (PENDIDIKAN/PEMBELAJARAN) MATEMATIKA
+// Sumber: PDF TugasAplikom1Nashiroh25030630031.pdf
+//
+// CATATAN:
+// Dokumen sumber berisi tabel dan uraian deskriptif, bukan perintah
+// atau latihan komputasi Euler Math Toolbox (EMT). Karena itu,
+// isi di bawah disimpan sebagai komentar/notes agar dapat dibuka
+// dan dibaca di EMT. Tidak ada perhitungan EMT yang diklaim telah
+// dijalankan dari dokumen ini.
+// ============================================================
+
+
+// A. DAFTAR SOFTWARE DAN KLASIFIKASI
+
+// 1. MATLAB
+// Pengembang : MathWorks (Cleve Moler)
+// Lisensi    : Komersial (Proprietary)
+// Situs      : https://www.mathworks.com/
+// Kategori pada tabel: Analisis Numerik, Analisis, Statistika,
+// Geometri, Optimisasi, Pendidikan/Pembelajaran.
+
+// 2. Mathematica
+// Pengembang : Wolfram Research (Stephen Wolfram)
+// Lisensi    : Komersial (Proprietary)
+// Situs      : https://www.wolfram.com/mathematica/
+// Kategori pada tabel: Analisis Numerik, Analisis, Statistika,
+// Geometri, Optimisasi, Pendidikan/Pembelajaran.
+
+// 3. Maple
+// Pengembang : Maplesoft (Waterloo Maple Inc.)
+// Lisensi    : Komersial (Proprietary)
+// Situs      : https://www.maplesoft.com/
+// Kategori pada tabel: Analisis Numerik, Analisis, Statistika,
+// Geometri, Optimisasi, Pendidikan/Pembelajaran.
+
+// 4. GNU Octave
+// Pengembang : GNU Project (John W. Eaton)
+// Lisensi    : Free & Open Source (GNU GPL)
+// Situs      : https://octave.org/
+// Kategori pada tabel: Analisis, Statistika, Geometri,
+// Optimisasi, Pendidikan/Pembelajaran.
+
+// 5. R
+// Pengembang : R Foundation (Ross Ihaka & Robert Gentleman)
+// Lisensi    : Free & Open Source (GNU GPL)
+// Situs      : https://www.r-project.org/
+// Kategori pada tabel: Analisis, Statistika, Optimisasi,
+// Pendidikan/Pembelajaran.
+
+// 6. GeoGebra
+// Pengembang : Markus Hohenwarter & GeoGebra Team
+// Lisensi    : Gratis/Freeware
+// Situs      : https://www.geogebra.org/
+// Kategori pada tabel: CAS Numerik, Analisis, Statistika,
+// Geometri, Pendidikan/Pembelajaran.
+
+// 7. SageMath
+// Pengembang : SageMath Project (William Stein)
+// Lisensi    : Free & Open Source (GNU GPL)
+// Situs      : https://www.sagemath.org/
+// Kategori pada tabel: CAS Numerik, Analisis, Statistika,
+// Geometri, Optimisasi, Pendidikan/Pembelajaran.
+
+// 8. Scilab
+// Pengembang : Scilab Enterprises / Dassault Systemes (awalnya INRIA)
+// Lisensi    : Free & Open Source (BGNU / CeCILL, sesuai dokumen)
+// Situs      : https://www.scilab.org/
+// Kategori pada tabel: Analisis, Statistika, Geometri,
+// Optimisasi, Pendidikan/Pembelajaran.
+
+// 9. Desmos
+// Pengembang : Desmos Studio PBC (Eli Luberoff)
+// Lisensi    : Gratis (Freeware Access)
+// Situs      : https://www.desmos.com/
+// Kategori pada tabel: Analisis, Statistika, Geometri,
+// Pendidikan/Pembelajaran.
+
+// 10. Euler Math Toolbox (EMT)
+// Pengembang : Rene Grothmann
+// Lisensi    : Gratis/Freeware
+// Situs      : https://euler-math-toolbox.de/
+// Kategori pada tabel: CAS Numerik, Analisis, Statistika,
+// Geometri, Optimisasi, Pendidikan/Pembelajaran.
+
+
+// B. PENJELASAN SINGKAT MASING-MASING SOFTWARE
+
+// 1. MATLAB (Matrix Laboratory)
+// Kegunaan utama:
+// Komputasi numerik resolusi tinggi, operasi matriks, analisis data,
+// pemrosesan sinyal dan gambar, pemodelan sistem dinamik (Simulink),
+// optimisasi, serta pengembangan algoritma dan kecerdasan buatan
+// (Machine Learning/Deep Learning).
+//
+// Sejarah dan perkembangan:
+// MATLAB diciptakan pada akhir tahun 1970-an oleh Cleve Moler,
+// profesor ilmu komputer di University of New Mexico. Tujuan awalnya
+// adalah memberi akses intuitif ke pustaka Fortran LINPACK dan
+// EISPACK tanpa menulis program Fortran secara manual. Pada tahun
+// 1984, Cleve Moler bersama Jack Little merintis MathWorks untuk
+// memproduksi MATLAB secara komersial.
+//
+// Peran dalam pendidikan matematika:
+// Digunakan di perguruan tinggi, terutama Teknik, Matematika Terapan,
+// dan Fisika, untuk simulasi sistem nyata, analisis numerik kompleks,
+// serta algoritma pemrosesan data medis dan sinyal.
+
+
+// 2. Mathematica
+// Kegunaan utama:
+// Sistem Aljabar Komputer (Computer Algebra System/CAS), perhitungan
+// simbolik, kalkulus diferensial dan integral tingkat tinggi,
+// visualisasi grafis 2D/3D interaktif, pengolahan bahasa alami,
+// serta pemodelan matematika sains kuantum.
+//
+// Sejarah dan perkembangan:
+// Mathematica diluncurkan pada 23 Juni 1988 oleh Stephen Wolfram.
+// Software ini memperkenalkan Notebook Interface yang menggabungkan
+// teks, kode, dan grafik interaktif. Mathematica juga menjadi dasar
+// bagi pengembangan Wolfram|Alpha.
+//
+// Peran dalam pendidikan matematika:
+// Mendukung pembelajaran kalkulus visual, pemodelan persamaan
+// diferensial, dan eksplorasi rumus aljabar abstrak.
+
+
+// 3. Maple
+// Kegunaan utama:
+// Manipulasi aljabar simbolik, penyelesaian persamaan diferensial,
+// analisis numerik, visualisasi konsep matematika interaktif,
+// serta pembuatan dokumen teknis matematis.
+//
+// Sejarah dan perkembangan:
+// Maple bermula pada November 1980 sebagai proyek riset Symbolic
+// Computation Group di University of Waterloo, Kanada. Pada tahun
+// 1988, Waterloo Maple Inc. (Maplesoft) didirikan untuk menangani
+// komersialisasi dan pengembangan software.
+//
+// Peran dalam pendidikan matematika:
+// Fitur Clickable Math dan paket instruksionalnya membantu pengajaran
+// aljabar linier, matematika diskrit, dan kalkulus.
+
+
+// 4. GNU Octave
+// Kegunaan utama:
+// Penyelesaian persamaan linier dan non-linier, komputasi matriks,
+// simulasi numerik, analisis statistik, serta eksperimen numerik
+// dengan bahasa yang kompatibel dengan MATLAB.
+//
+// Sejarah dan perkembangan:
+// Pengembangan dimulai sekitar tahun 1988 oleh John W. Eaton sebagai
+// perangkat pembantu mata kuliah desain reaktor kimia di University
+// of Texas. Nama Octave diambil dari Octave Levenspiel.
+//
+// Peran dalam pendidikan matematika:
+// Memberikan alternatif gratis bagi mahasiswa dan institusi yang
+// membutuhkan lingkungan komputasi serupa MATLAB.
+
+
+// 5. R
+// Kegunaan utama:
+// Komputasi statistik tingkat tinggi, pemodelan linier dan non-linier,
+// analisis deret waktu (time-series), uji statistik, klasifikasi,
+// klastering, dan visualisasi data.
+//
+// Sejarah dan perkembangan:
+// R dikembangkan pada awal 1990-an di University of Auckland,
+// Selandia Baru, oleh Ross Ihaka dan Robert Gentleman. R merupakan
+// software open-source yang terinspirasi dari bahasa statistik S.
+//
+// Peran dalam pendidikan matematika:
+// Digunakan dalam pengajaran statistika, ekonometrika, dan sains data
+// di tingkat universitas serta didukung banyak paket pustaka CRAN.
+
+
+// 6. GeoGebra
+// Kegunaan utama:
+// Media pembelajaran interaktif yang menghubungkan geometri, aljabar,
+// spreadsheet, grafik fungsi, statistik dasar, dan kalkulus.
+//
+// Sejarah dan perkembangan:
+// GeoGebra diciptakan pada tahun 2001 oleh Markus Hohenwarter sebagai
+// bagian dari tesis magister pendidikan matematika dan ilmu komputer
+// di University of Salzburg, Austria. Tujuannya menggabungkan
+// geometri dinamis dan aljabar dalam satu tampilan.
+//
+// Peran dalam pendidikan matematika:
+// Digunakan dari tingkat sekolah dasar hingga menengah. Guru dapat
+// membuat Applet interaktif untuk menghubungkan persamaan aljabar
+// dengan bentuk geometris.
+
+
+// 7. SageMath
+// Kegunaan utama:
+// Komputasi matematika terpadu yang mencakup teori bilangan, aljabar
+// abstrak, geometri, kalkulus, kombinatorika, aljabar linier, dan
+// komputasi simbolik berbasis Python.
+//
+// Sejarah dan perkembangan:
+// SageMath (awalnya SAGE) diluncurkan pada tahun 2005 oleh William
+// Stein dari University of Washington. Tujuannya menyediakan
+// alternatif open-source dengan mengintegrasikan berbagai pustaka
+// matematika terbuka.
+//
+// Peran dalam pendidikan matematika:
+// Membantu mahasiswa dan peneliti mempelajari matematika murni dan
+// terapan melalui antarmuka web seperti Jupyter Notebook.
+
+
+// 8. Scilab
+// Kegunaan utama:
+// Komputasi numerik, pemrosesan sinyal, analisis statistik,
+// pemodelan sistem dinamik melalui Xcos, dan optimisasi matematika
+// serta rekayasa.
+//
+// Sejarah dan perkembangan:
+// Scilab dikembangkan sejak tahun 1990 oleh peneliti INRIA dan ENPC
+// di Prancis. Scilab Consortium didirikan pada tahun 2003 untuk
+// memelihara proyek ini; pengelolaan selanjutnya melibatkan Scilab
+// Enterprises dan dukungan Dassault Systemes.
+//
+// Peran dalam pendidikan matematika:
+// Digunakan dalam pembelajaran teori kendali sistem dinamik,
+// simulasi sinyal analog/digital, dan persamaan diferensial terapan.
+
+
+// 9. Desmos
+// Kegunaan utama:
+// Kalkulator grafik 2D berbasis web untuk memplot fungsi aljabar,
+// pertidaksamaan, tabel data parametrik, transformasi geometri,
+// dan kalkulator ilmiah interaktif.
+//
+// Sejarah dan perkembangan:
+// Desmos didirikan oleh Eli Luberoff pada tahun 2011 sebagai startup
+// teknologi pendidikan. Tujuannya menyediakan akses kalkulator
+// grafik berkualitas secara gratis.
+//
+// Peran dalam pendidikan matematika:
+// Membantu siswa SMP dan SMA mengeksplorasi pergeseran kurva,
+// fungsi kuadrat, trigonometri, dan konsep dasar aljabar.
+
+
+// 10. Euler Math Toolbox (EMT)
+// Kegunaan utama:
+// Komputasi numerik tingkat lanjut, manipulasi simbolik melalui
+// integrasi mesin Maxima, visualisasi grafik 2D/3D, dan perhitungan
+// kalkulus interval terpresisi.
+//
+// Sejarah dan perkembangan:
+// EMT diciptakan pada tahun 1988 oleh Rene Grothmann, profesor
+// matematika di Catholic University of Eichstatt-Ingolstadt, Jerman.
+// EMT awalnya dirancang mirip MATLAB dan kemudian mengintegrasikan
+// sistem aljabar komputer Maxima.
+//
+// Peran dalam pendidikan matematika:
+// Digunakan untuk menyusun bahan ajar komputasi terpadu yang
+// menggabungkan perhitungan numerik dan aljabar simbolik.
+
+
+// ============================================================
+// AKHIR CATATAN TUGAS APLIKOM 1
+// ============================================================
